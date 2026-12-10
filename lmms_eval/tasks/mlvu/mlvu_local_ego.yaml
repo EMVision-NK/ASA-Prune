@@ -1,0 +1,8 @@
+include: _default_template_yaml
+task: mlvu_local_ego
+dataset_name: ego
+dataset_kwargs:
+  token: True
+  data_files:
+    test: ${HF_HOME}/MLVU/json/3_ego.json
+test_split: test

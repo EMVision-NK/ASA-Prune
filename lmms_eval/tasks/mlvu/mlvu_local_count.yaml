@@ -1,0 +1,8 @@
+include: _default_template_yaml
+task: mlvu_local_count
+dataset_name: count
+dataset_kwargs:
+  token: True
+  data_files:
+    test: ${HF_HOME}/MLVU/json/4_count.json
+test_split: test

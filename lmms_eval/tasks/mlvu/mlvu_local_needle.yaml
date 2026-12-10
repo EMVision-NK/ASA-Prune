@@ -1,0 +1,8 @@
+include: _default_template_yaml
+task: mlvu_local_needle
+dataset_name: findNeedle
+dataset_kwargs:
+  token: True
+  data_files:
+    test: ${HF_HOME}/MLVU/json/2_needle.json
+test_split: test

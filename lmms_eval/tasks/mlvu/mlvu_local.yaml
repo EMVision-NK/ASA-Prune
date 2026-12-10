@@ -1,0 +1,9 @@
+group: mlvu_local
+task:
+  - mlvu_local_plotqa
+  - mlvu_local_needle
+  - mlvu_local_ego
+  - mlvu_local_count
+  - mlvu_local_order
+  - mlvu_local_anomaly_reco
+  - mlvu_local_topic_reasoning

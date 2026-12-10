@@ -1,0 +1,8 @@
+include: _default_template_yaml
+task: mlvu_local_topic_reasoning
+dataset_name: topic_reasoning
+dataset_kwargs:
+  token: True
+  data_files:
+    test: ${HF_HOME}/MLVU/json/7_topic_reasoning.json
+test_split: test
